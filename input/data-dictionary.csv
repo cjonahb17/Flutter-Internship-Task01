@@ -1,0 +1,6 @@
+field,example,meaning_or_unit
+job_id,JOB-0001,Synthetic identifier; preserve as text
+service,Installation,Service; fictional practice value
+slot,14:00,Slot; fictional practice value
+status,open,Status; fictional practice value
+technician,Tech-A,Technician; fictional practice value

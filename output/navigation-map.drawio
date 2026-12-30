@@ -1,0 +1,40 @@
+<mxfile host="app.diagrams.net">
+  <diagram name="Page-1" id="ZsPDud-C3xXqu9N3ICF0">
+    <mxGraphModel dx="1212" dy="1021" grid="0" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="0" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="nBpgYmZ-yu255ElkQKDz-10" edge="1" parent="1" source="nBpgYmZ-yu255ElkQKDz-2" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;libavoidRouting=1;libavoidLanes=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;strokeColor=#8A94A6;strokeWidth=1.25;fontSize=11;fontColor=#5A626E;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endArrow=blockThin;endFill=1;endSize=7;" target="nBpgYmZ-yu255ElkQKDz-3">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="nBpgYmZ-yu255ElkQKDz-2" parent="1" style="rounded=0;whiteSpace=wrap;html=1;strokeColor=#3700CC;strokeWidth=1;fontSize=13;fontColor=#ffffff;fillColor=#6a00ff;" value="JOB LIST SCREEN&lt;br&gt;&lt;p&gt;&lt;span&gt;Route: /jobs&lt;/span&gt;&lt;/p&gt;&lt;p&gt;&lt;span&gt;Displays all jobs&lt;/span&gt;&lt;/p&gt;&lt;p&gt;&lt;code&gt;If no jobs&amp;nbsp;&lt;/code&gt;&lt;span style=&quot;font-family: monospace; background-color: transparent; color: light-dark(rgb(255, 255, 255), rgb(18, 18, 18));&quot;&gt;→&lt;/span&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(rgb(255, 255, 255), rgb(18, 18, 18));&quot;&gt;&amp;nbsp;Show &quot;No jobs available&quot;&lt;/span&gt;&lt;/p&gt;&lt;p&gt;&lt;code&gt;If Missing job_id → Reject record&lt;/code&gt;&lt;/p&gt;&lt;p&gt;&lt;code&gt;If constraint violated → Reject record&lt;/code&gt;&lt;/p&gt;&lt;p&gt;&lt;span&gt;Action: Select a job&lt;/span&gt;&lt;/p&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="190" width="331" x="105" y="-32" as="geometry" />
+        </mxCell>
+        <mxCell id="nBpgYmZ-yu255ElkQKDz-8" edge="1" parent="1" source="nBpgYmZ-yu255ElkQKDz-3" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;libavoidRouting=1;libavoidLanes=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;strokeColor=#8A94A6;strokeWidth=1.25;fontSize=11;fontColor=#5A626E;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endArrow=blockThin;endFill=1;endSize=7;" target="nBpgYmZ-yu255ElkQKDz-4">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="nBpgYmZ-yu255ElkQKDz-3" parent="1" style="rounded=0;whiteSpace=wrap;html=1;strokeColor=#006EAF;strokeWidth=1;fontSize=13;fontColor=#ffffff;fillColor=#1ba1e2;" value="&lt;p&gt;&lt;strong&gt;JOB DETAILS SCREEN&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Route: /jobs/:job_id&lt;/p&gt;&lt;p&gt;View the details of jobs&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Back | Complete Job&lt;/strong&gt;&lt;/p&gt;" vertex="1">
+          <mxGeometry height="204" width="245.25" x="147.88" y="252" as="geometry" />
+        </mxCell>
+        <mxCell id="xqBKpKZ21cPNTkc1w4-L-3" edge="1" parent="1" source="nBpgYmZ-yu255ElkQKDz-4" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;libavoidLanes=1;exitX=0.75;exitY=0;exitDx=0;exitDy=0;strokeColor=#8A94A6;strokeWidth=1.25;fontSize=11;fontColor=#5A626E;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endArrow=blockThin;endFill=1;endSize=7;entryX=0.695;entryY=1.003;entryDx=0;entryDy=0;entryPerimeter=0;" target="nBpgYmZ-yu255ElkQKDz-3">
+          <mxGeometry relative="1" x="-0.2323" as="geometry">
+            <Array as="points">
+              <mxPoint x="327.8" y="638.3" />
+              <mxPoint x="318.3" y="638.3" />
+            </Array>
+            <mxPoint x="322.53" y="496.61" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="nBpgYmZ-yu255ElkQKDz-4" parent="1" style="rounded=0;whiteSpace=wrap;html=1;strokeColor=#005700;strokeWidth=1;fontSize=13;fontColor=#ffffff;fillColor=#008a00;" value="&lt;p&gt;&lt;strong&gt;JOB COMPLETION SCREEN&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Route: /jobs/:job_id/complete&lt;/p&gt;&lt;p&gt;Confirm Completion | Cancel&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Success: Job marked CLOSED&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Return to Job List&lt;/p&gt;" vertex="1">
+          <mxGeometry height="195" width="229" x="156" y="635" as="geometry" />
+        </mxCell>
+        <mxCell id="p8YHgCkpQPPVrOz-rekN-3" edge="1" parent="1" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;libavoidRouting=1;libavoidLanes=1;strokeColor=#8A94A6;strokeWidth=1.25;fontSize=11;fontColor=#5A626E;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endArrow=blockThin;endFill=1;endSize=7;">
+          <mxGeometry relative="1" x="-0.1878" as="geometry">
+            <mxPoint x="327" y="248.89" as="sourcePoint" />
+            <mxPoint x="327" y="160" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

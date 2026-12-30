@@ -1,0 +1,4 @@
+test_id,test_case,expected,observed,pass_fail,evidence
+T01,Normal input,allow navigation to the selected job's details and completion screen.,The three screens and their navigation paths are defined in the navigation map.,pass,
+T02,Missing or empty input,"Display ""No jobs available"" when the input contains zero job records.","The Job List screen specifies the empty-state message ""No jobs available"".",pass,
+T03,Constraint violation,Reject the input record when a field violates the defined data constraint.,Input record violating data constraint is rejected.,pass,
